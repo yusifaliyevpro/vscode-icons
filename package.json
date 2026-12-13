@@ -52,14 +52,14 @@
     "generate": "node --no-warnings folder-icon-maker/generate.ts"
   },
   "devDependencies": {
-    "@types/node": "24.19.4",
+    "@types/node": "24.19.5",
     "@vscode/vsce": "4.1.1",
     "greenly": "1.4.0",
-    "ovsx": "1.4.0",
+    "ovsx": "1.5.0",
     "oxfmt": "0.82.0",
     "oxlint": "1.97.0",
     "oxlint-tsgolint": "7.0.2009",
-    "tsdown": "0.23.9",
+    "tsdown": "0.23.10",
     "typescript": "7.0.2"
   },
   "contributes": {
