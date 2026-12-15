@@ -56,8 +56,8 @@
     "@vscode/vsce": "4.1.1",
     "greenly": "1.4.0",
     "ovsx": "1.5.0",
-    "oxfmt": "0.82.0",
-    "oxlint": "1.97.0",
+    "oxfmt": "0.83.0",
+    "oxlint": "1.98.0",
     "oxlint-tsgolint": "7.0.2009",
     "tsdown": "0.23.10",
     "typescript": "7.0.2"
