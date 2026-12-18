@@ -15,8 +15,8 @@ importers:
         specifier: 4.1.1
         version: 4.1.1
       greenly:
-        specifier: 1.4.0
-        version: 1.4.0
+        specifier: 1.6.0
+        version: 1.6.0
       ovsx:
         specifier: 1.5.0
         version: 1.5.0(@types/node@24.19.5)
@@ -1193,8 +1193,8 @@ packages:
   graceful-fs@4.2.11:
     resolution: {integrity: sha512-RbJ5/jmFcNNCcDV5o9eTnBLJ/HszWV0P73bc+Ff4nS/rJj+YaS6IGyiOL0VoBYX+l1Wrl3k63h/KrH+nhJ0XvQ==}
 
-  greenly@1.4.0:
-    resolution: {integrity: sha512-iQsbYV6+u4J43NayCMEN7edFZZshcXleKB8IMGdVr7xqZeKzUJdd+77CnpEVYBHGuDYfD+QxsaC2pxfGn9bRsg==}
+  greenly@1.6.0:
+    resolution: {integrity: sha512-wL46NJnieMLMiFyIDmdbsnKXUmCaY7dr3OesDGw01BTqvmnk9S61MBZpznobawdGj+Pv+gx64xYWHAG30vHMTw==}
     engines: {node: '>=22.18.0'}
     hasBin: true
 
@@ -2488,7 +2488,7 @@ snapshots:
 
   graceful-fs@4.2.11: {}
 
-  greenly@1.4.0:
+  greenly@1.6.0:
     dependencies:
       jiti: 2.7.0
 

@@ -54,7 +54,7 @@
   "devDependencies": {
     "@types/node": "24.19.5",
     "@vscode/vsce": "4.1.1",
-    "greenly": "1.4.0",
+    "greenly": "1.6.0",
     "ovsx": "1.5.0",
     "oxfmt": "0.83.0",
     "oxlint": "1.98.0",
